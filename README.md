@@ -37,7 +37,15 @@ An isolated enterprise network and Active Directory infrastructure lab built in 
 
 ---
 
+## Lab Screenshots
+### Hidden Network Share & Mapped Drive
+![Active Directory Hidden Share and Mapped Drive](screenshots/ad-mapped-drive-share.png)
+
+*Isolated VMware lab showing a domain-joined Windows 10 client accessing a hidden network share (`\\ad_dns\muhasebe_dokuman$`) mapped as drive `M:`.*
+
+---
+
 ## Next Planned Additions
 - [ ] Anonymized topology diagram (`docs/topology.png`)
 - [ ] Sanitized PowerShell helper scripts (`scripts/`)
-- [ ] Lab verification screenshots (`screenshots/`)
+- [x] Lab verification screenshots (`screenshots/`)
